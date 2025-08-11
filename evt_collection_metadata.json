@@ -1,0 +1,798 @@
+{
+  "id": "estadisticas_vitales_tasas",
+  "name": "Estadísticas Vitales (tasas)",
+  "description": "Contiene los indicadores de tasa de mortalidad infantil, tasa de natalidad y tasa de mortalidad fetal total para todas las provincias.",
+  "variables": ["indicador", "nombre_provincia"],
+  "valores_disponibles": [
+    {
+      "variable": "indicador",
+      "valor": ["tasa_mortalidad_infantil", "tasa_natalidad", "tasa_mortalidad_fetal"]
+    },
+    {
+      "variable": "nombre_provincia",
+      "valor": [
+        "todas",
+        "buenos_aires",
+        "catamarca",
+        "chaco",
+        "chubut",
+        "ciudad_autonoma_de_buenos_aires",
+        "cordoba",
+        "corrientes",
+        "entre_rios",
+        "formosa",
+        "jujuy",
+        "la_pampa",
+        "la_rioja",
+        "mendoza",
+        "misiones",
+        "neuquen",
+        "rio_negro",
+        "salta",
+        "san_juan",
+        "san_luis",
+        "santa_cruz",
+        "santa_fe",
+        "santiago_del_estero",
+        "tierra_del_fuego",
+        "tucuman"
+      ]
+    }
+  ],
+  "series_contenidas": {
+    "tn_arg": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "argentina"
+      }
+    ],
+    "tn_02": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "ciudad_autonoma_de_buenos_aires"
+      }
+    ],
+    "tn_06": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "buenos_aires"
+      }
+    ],
+    "tn_10": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "catamarca"
+      }
+    ],
+    "tn_14": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "cordoba"
+      }
+    ],
+    "tn_18": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "corrientes"
+      }
+    ],
+    "tn_22": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "chaco"
+      }
+    ],
+    "tn_26": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "chubut"
+      }
+    ],
+    "tn_30": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "entre_rios"
+      }
+    ],
+    "tn_34": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "formosa"
+      }
+    ],
+    "tn_38": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "jujuy"
+      }
+    ],
+    "tn_42": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "la_pampa"
+      }
+    ],
+    "tn_46": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "la_rioja"
+      }
+    ],
+    "tn_50": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "mendoza"
+      }
+    ],
+    "tn_54": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "misiones"
+      }
+    ],
+    "tn_58": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "neuquen"
+      }
+    ],
+    "tn_62": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "rio_negro"
+      }
+    ],
+    "tn_66": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "salta"
+      }
+    ],
+    "tn_70": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "san_juan"
+      }
+    ],
+    "tn_74": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "san_luis"
+      }
+    ],
+    "tn_78": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santa_cruz"
+      }
+    ],
+    "tn_82": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santa_fe"
+      }
+    ],
+    "tn_86": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santiago_del_estero"
+      }
+    ],
+    "tn_90": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "tucuman"
+      }
+    ],
+    "tn_94": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_natalidad"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "tierra_del_fuego"
+      }
+    ],
+    "tmi_arg": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "argentina"
+      }
+    ],
+    "tmi_02": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "ciudad_autonoma_de_buenos_aires"
+      }
+    ],
+    "tmi_06": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "buenos_aires"
+      }
+    ],
+    "tmi_10": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "catamarca"
+      }
+    ],
+    "tmi_14": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "cordoba"
+      }
+    ],
+    "tmi_18": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "corrientes"
+      }
+    ],
+    "tmi_22": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "chaco"
+      }
+    ],
+    "tmi_26": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "chubut"
+      }
+    ],
+    "tmi_30": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "entre_rios"
+      }
+    ],
+    "tmi_34": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "formosa"
+      }
+    ],
+    "tmi_38": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "jujuy"
+      }
+    ],
+    "tmi_42": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "la_pampa"
+      }
+    ],
+    "tmi_46": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "la_rioja"
+      }
+    ],
+    "tmi_50": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "mendoza"
+      }
+    ],
+    "tmi_54": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "misiones"
+      }
+    ],
+    "tmi_58": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "neuquen"
+      }
+    ],
+    "tmi_62": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "rio_negro"
+      }
+    ],
+    "tmi_66": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "salta"
+      }
+    ],
+    "tmi_70": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "san_juan"
+      }
+    ],
+    "tmi_74": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "san_luis"
+      }
+    ],
+    "tmi_78": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santa_cruz"
+      }
+    ],
+    "tmi_82": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santa_fe"
+      }
+    ],
+    "tmi_86": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santiago_del_estero"
+      }
+    ],
+    "tmi_90": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "tucuman"
+      }
+    ],
+    "tmi_94": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_infantil"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "tierra_del_fuego"
+      }
+    ],
+    "tmf_arg": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "argentina"
+      }
+    ],
+    "tmf_02": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "ciudad_autonoma_de_buenos_aires"
+      }
+    ],
+    "tmf_06": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "buenos_aires"
+      }
+    ],
+    "tmf_10": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "catamarca"
+      }
+    ],
+    "tmf_14": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "cordoba"
+      }
+    ],
+    "tmf_18": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "corrientes"
+      }
+    ],
+    "tmf_22": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "chaco"
+      }
+    ],
+    "tmf_26": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "chubut"
+      }
+    ],
+    "tmf_30": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "entre_rios"
+      }
+    ],
+    "tmf_34": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "formosa"
+      }
+    ],
+    "tmf_38": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "jujuy"
+      }
+    ],
+    "tmf_42": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "la_pampa"
+      }
+    ],
+    "tmf_46": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "la_rioja"
+      }
+    ],
+    "tmf_50": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "mendoza"
+      }
+    ],
+    "tmf_54": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "misiones"
+      }
+    ],
+    "tmf_58": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "neuquen"
+      }
+    ],
+    "tmf_62": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "rio_negro"
+      }
+    ],
+    "tmf_66": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "salta"
+      }
+    ],
+    "tmf_70": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "san_juan"
+      }
+    ],
+    "tmf_74": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "san_luis"
+      }
+    ],
+    "tmf_78": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santa_cruz"
+      }
+    ],
+    "tmf_82": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santa_fe"
+      }
+    ],
+    "tmf_86": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "santiago_del_estero"
+      }
+    ],
+    "tmf_90": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "tucuman"
+      }
+    ],
+    "tmf_94": [
+      {
+        "variable": "indicador",
+        "valor": "tasa_mortalidad_fetal"
+      },
+      {
+        "variable": "provincia_nombre",
+        "valor": "tierra_del_fuego"
+      }
+    ]
+  }
+}
+
+
+
+
